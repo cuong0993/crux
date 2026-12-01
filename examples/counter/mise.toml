@@ -1,0 +1,5 @@
+[tools]
+"github:boltffi/boltffi" = "latest"
+just = "latest"
+rust = "latest"
+xcodegen = "latest"
